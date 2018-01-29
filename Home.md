@@ -10,3 +10,9 @@
 ![PICTURE](https://media.paperblog.fr/i/755/7558703/pendant-mois-employes-dune-entreprise-ont-tra-L-enI66k.jpeg)
 
 les logiciels facilitent les payements des employers
+
+
+![ghjk](https://previews.123rf.com/images/kasto/kasto1603/kasto160300436/54811453-chef-d-%C3%A9quipe-r%C3%A9ussie-et-propri%C3%A9taire-d-une-entreprise-leader-r%C3%A9union-d-affaires-en-interne-expliqu.jpg)
+
+une entreprise en phase de payement
+
