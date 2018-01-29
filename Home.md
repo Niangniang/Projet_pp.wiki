@@ -1,5 +1,6 @@
-# Bienvenue dans mon wiki !!!
+# Bienvenue dans mon wik wiki !!!
 
 
+![ma photo](http://media.rtl.fr/cache/DOOeU8a2xaLHTnLnn20VBA/2000v1330-0/online/image/2017/0927/7790254646_des-employes-au-sein-d-une-entreprise-illustration.jpg)
 
-![first picture](https://www.petite-entreprise.net/images-donnees/fiches/articles/images/champ___8/communication1@w_720.jpg)
+      gestion des employers d'une entreprise
